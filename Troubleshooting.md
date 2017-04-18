@@ -16,13 +16,14 @@ or
 git -c http.sslVerify=false clone git@github.com:JeffersonLab/clas12-offline-software.git
 ```
 
-## Certificates
+# JLab Certificates
 One some of the JLab networks, if your computer is not CUE-ified, you may need to deal with certificates to get maven/gradle to cope with JLab's certificate / proxy setup. 
 
-### OSX
-On OSX, to get java (maven) to use JLab's certificate (password=changeit):
+## OSX
 
-#### Java/Maven
+### Java/Maven
+To get java (maven) to use JLab's certificate, download JLabCA.crt from https://pki.jlab.org, and then install it via (where password=changeit):
+
 ```
 cd `/usr/libexec/java_home`/jre/lib/security
 sudo cp cacerts cacerts.orig
@@ -34,7 +35,7 @@ Adding this to your ```~/.mavenrc``` may also be necessary:
 MAVEN_OPTS="-Dmaven.wagon.http.ssl.insecure=true -Dmaven.wagon.http.ssl.allowall=true -Dmaven.wagon.http.ssl.ignore.validity.dates=true"
 ```
 
-#### Gradle
+### Gradle
 To get gradle to use the JLab certificate, try adding the following to ```common-tools/clas-jcsg/gradle.properties```:
 
 ```
