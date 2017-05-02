@@ -11,6 +11,14 @@ and to change your address, do:
 git config user.email "name@example.com"
 ```
 
+or
+
+``` tcsh
+git config --global user.email "name@example.com"
+```
+
+for a more permanent change.
+
 # Repository Cloning
 If the git clone command doesn't work, try
 
