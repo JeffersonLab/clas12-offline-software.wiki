@@ -1,3 +1,17 @@
+# Git settings
+To make sure github recognizes you while you work on your local machine, make sure you configure git with the correct email address. To check your current address, do:
+
+``` tcsh
+git config user.email
+```
+
+and to change your address, do:
+
+``` tcsh
+git config user.email "name@example.com"
+```
+
+# Repository Cloning
 If the git clone command doesn't work, try
 
 ```tcsh
