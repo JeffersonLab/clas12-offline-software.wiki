@@ -58,4 +58,8 @@ farm.stage:          NO VALUE
 farm.track:          "debug"
 farm.system:         "jlab"
 ```
-To change any of these settings, use "set <option> <value>" (e.g. "set threads 2" will run the reconstruction with two threads).
+To change any of these settings, use "set <option> <value>" (e.g. "set threads 2" will run the reconstruction with two threads). CLARA comes with a small test file which will run using the default settings; to start reconstructing it, simply do:
+```tcsh
+run local
+```
+Note that the test file is located in inputDir, it's filename is given in the fileList file, and the reconstructed output file will be in outputDir.
