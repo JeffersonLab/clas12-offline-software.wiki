@@ -1,5 +1,5 @@
 # Reconstruction with CLARA
-To run clara, you first have to install it. The installation process will automatically download coatjava (you can specify the version number).
+To run clara, you first have to install it. The installation process will automatically download coatjava (you can specify the version number). For complete documentation see https://claraweb.jlab.org.
 
 ## CLARA Installation
 To install clara, run the following commands (with tcsh shell):
