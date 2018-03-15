@@ -17,8 +17,6 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
   * `git commit -m 'MyEngine:  code cleanup' path/to/cleanedup/files`
 * push local changes to remote repository:
   * `git push origin myBranch`
-* go to your branch/fork in web browser and do a pull request
-  * assign a reviewer
 
 ## commits
 All commits should have useful messages
@@ -41,8 +39,8 @@ Here `master` is the main branch for development.  This is more similar to our c
 1. make a new branch off of `master`, or fork repo and work on `master`
 2. make changes, complete task, test changes (including running some/all builtin validation tests)
 3. submit pull request via github website
-4. request accepted (use github website for commenting/amending/rejecting pull requests)
-5. delete branch
+4. request accepted/amended/commented/rejected by someone else
+5. if accepted and merged into main branch, probably just delete your branch
 
 ### B
 Here `development` is the main branch for development and would be used like `master` in _A_ above, i.e. the only modification to the steps is in #1:
