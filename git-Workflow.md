@@ -45,7 +45,7 @@ Here `master` is the main branch for development.  This is more similar to our c
 5. delete branch
 
 ### B
-Similar to _A_, except here `development` would be used like `master` in _A_ above, i.e. the only modification is Step 1:
+Here `development` is the main branch for development and would be used like `master` in _A_ above, i.e. the only modification to the steps is in #1:
 1. make a new off of `development`, or fork repo and work on `development`
 
 Testing and development is done on the `development` branch, fully vetted before merging to `master`:
