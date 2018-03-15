@@ -49,6 +49,6 @@ Here `development` is the main branch for development and would be used like `ma
 1. make a new branch off of `development`, or fork repo and work on `development`
 
 Testing and development is done on the `development` branch, fully vetted before merging to `master`:
-* no one submits a pull request or commit on `master`
+* no one ever submits a pull request or commit on `master`
 * `development` branch is merged into `master` by the expert, e.g. for a new release
 * all releases are done on `master`, pre-releases can be done on `development`
