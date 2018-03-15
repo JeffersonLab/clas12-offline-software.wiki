@@ -47,6 +47,7 @@ Here `master` is the main branch for development.  This is more similar to our c
 ### B
 Here `development` is the main branch for development and testing and would be used like `master` in _A_ above, i.e. the only modification is Step 1:
 1. make a new off of `development`, or fork repo and work on `development`
+
 Testing and development is done on the `development` branch, fully vetted before merging to `master`:
 * no one submits a pull request or commit on `master`
 * `development` branch is merged into `master` by the expert, e.g. for a new release
