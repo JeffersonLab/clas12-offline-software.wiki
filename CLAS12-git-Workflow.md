@@ -1,4 +1,4 @@
-One of the main advantages of git (vs svn/cvs) is branches/forks.  Some of the advantages of github are "issues" and their "assignees", pull request "reviewers".  All this benefits situations with many simultaneous developers and fast and tractable development.
+One of the main advantages of git (vs svn/cvs) is branches/forks.  Some of the advantages of github are "issues" and their "assignees", pull request "reviewers".  All this benefits situations with many simultaneous developers and fast to allow for more tractable software development.
 
 ## branches
 Branches/forks are easiest if used temporarily, for smaller projects with well-defined goals.  Your own neverending branch for all your development, spanning multiple topics, can be a headache if it gets too far behind its mother branch.
