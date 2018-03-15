@@ -13,7 +13,6 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
   * off of `development`:
     * `git checkout development`
     * `git checkout -b myBranch development`
-* edit files
 * commit changes in your local repository:
   * `git commit -m 'MyEngine:  code cleanup' path/to/cleanedup/files`
 * push local changes to remote repository:
