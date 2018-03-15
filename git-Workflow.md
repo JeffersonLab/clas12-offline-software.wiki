@@ -31,7 +31,7 @@ All commits should have useful messages
 * pull request's comments can say whether issue is resolved
   * issue should be closed/amended when pull request is accepted
 
-## Workflows
+## workflows
 No direct commits to the main branch, only pull requests, not even "experts".  No pull requests should be accepted by the requester, not even "experts".  Pull requests can/should also tag a reviewer.  All this serves at least to announce the changes, ideally to put some more eyes on it before they happen, hopefully to make development more transparent to all and easier to catch bugs before the propagate.
 
 ### A
