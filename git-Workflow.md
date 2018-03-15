@@ -28,8 +28,7 @@ All commits should have useful messages
 ## github "issues"
 * anyone can make an "issue", and "assign" it to someone
 * one model is that each issue is addressed on one unique branch of the same name
-* pull request's comments can say whether issue is resolved
-  * issue should be closed/amended when pull request is accepted
+* pull request's comments can/should say whether issue is resolved, and issue closed/amended accordingly
 
 ## workflows
 No direct commits to the main branch, only pull requests, not even "experts".  No pull requests should be accepted by the requester, not even "experts".  Pull requests can/should also tag a reviewer.  All this serves at least to announce the changes, ideally to put some more eyes on it, hopefully to make development more transparent to all and easier to catch bugs before they propagate.
