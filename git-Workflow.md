@@ -34,10 +34,10 @@ All commits should have useful messages
   * issue should be closed/amended when pull request is accepted
 
 ## Workflows
-No direct commits to the main branch, only pull requests, not even "experts".  No pull requests should be accepted by the requester, not even "experts".  Pull requests can/should also tag a reviewer.  All this serves at least to announce the changes, ideally to put some more eyes on it before they happen, hopefully to make development more transparent to all and easier to catch bugs before they happen.
+No direct commits to the main branch, only pull requests, not even "experts".  No pull requests should be accepted by the requester, not even "experts".  Pull requests can/should also tag a reviewer.  All this serves at least to announce the changes, ideally to put some more eyes on it before they happen, hopefully to make development more transparent to all and easier to catch bugs before the propagate.
 
 ### A
-Here `master` is the main branch for development.  This is more similar to our current workflow
+Here `master` is the main branch for development.  This is more similar to our current workflow than _B_ below.
 1. make a new branch off of `master`, or fork repo and work on `master`
 2. make changes, complete task, test changes (including running some/all builtin validation tests)
 3. submit pull request via github website
@@ -45,7 +45,7 @@ Here `master` is the main branch for development.  This is more similar to our c
 5. delete branch
 
 ### B
-Here `development` is the main branch for development and testing and would be used like `master` in _A_ above, i.e. the only modification is Step 1:
+Similar to _A_, except here `development` would be used like `master` in _A_ above, i.e. the only modification is Step 1:
 1. make a new off of `development`, or fork repo and work on `development`
 
 Testing and development is done on the `development` branch, fully vetted before merging to `master`:
