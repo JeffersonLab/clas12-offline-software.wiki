@@ -18,12 +18,6 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
 * push local changes to remote repository:
   * `git push origin myBranch`
 
-## commits
-All commits should have useful messages
-* e.g. just 'minor' or 'updated [my detector]' are not very useful
-* concisely state what was really changed
-* can/should reference the packake/dir that was upgraded
-* note that you can also use multiple commit messages (-m) on one commit
 
 ## github "issues"
 * anyone can make an "issue", and "assign" it to someone
@@ -32,11 +26,16 @@ All commits should have useful messages
 
 ## workflows
 
-### policies
+### general policies
 These serve at least to announce the changes, ideally to put some more eyes on it, hopefully to make development more transparent to all and easier to catch bugs before they propagate.
 * No direct commits to the main branch, only pull requests, not even "experts".
 * No pull requests should be accepted by the requester, not even "experts".
 * Pull requests can/should also tag a reviewer.
+* All commits should have useful messages
+  * e.g. just 'minor' or 'updated [my detector]' are not very useful
+  * concisely state what was really changed
+  * can/should reference the packake/dir that was upgraded
+  * note that you can also use multiple commit messages (-m) on one commit
 
 ### A (old model)
 Here `master` is the main branch for development.  This is more similar to our current workflow than _B_ below.
