@@ -21,17 +21,18 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
 * go to your branch/fork in web browser and do a pull request
   * assign a reviewer
 
+## commits
 All commits should have useful messages
 * e.g. just 'minor' or 'updated [my detector]' are not very useful
 * concisely state what was really changed
 * can/should reference the packake/dir that was upgraded
 * note that you can also use multiple commit messages (-m) on one commit
 
-github "issues"
-* anyone can make an "issue"
+## github "issues"
+* anyone can make an "issue", and "assign" it to someone
 * one model is that each issue is addressed on one unique branch of the same name
-* pull request's comments say whether issue is resolved
-  * if so, issue is closed when pull request is accepted
+* pull request's comments can say whether issue is resolved
+  * issue should be closed/amended when pull request is accepted
 
 ## Workflows
 No direct commits to the main branch, only pull requests, not even "experts".  No pull requests should be accepted by the requester, not even "experts".  Pull requests can/should also tag a reviewer.  All this serves at least to announce the changes, ideally to put some more eyes on it before they happen, hopefully to make development more transparent to all and easier to catch bugs before they happen.
