@@ -49,6 +49,4 @@ Here `development` is the main branch for development and testing and would be u
 1. make a new off of `development`, or fork repo and work on `development`
 * master is only touched by the expert, no one submits a pull request/commit on master
 * development branch is merged into master by the expert, e.g. for a new release
-* master is always "good", never ever broken
-* all releases are done on master
-* pre-releases can be done on development
+* all releases are done on master, pre-releases can be done on development
