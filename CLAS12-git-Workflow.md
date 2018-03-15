@@ -21,8 +21,7 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
 
 ## github "issues"
 * anyone can make an "issue", and "assign" it to someone
-* one model is that each issue is addressed on one unique branch of the same name
-* pull request's comments can/should say whether issue is resolved, and issue closed/amended accordingly
+* one model is that each issue is addressed on one unique branch of the same name, and the corresponding pull request's comments can/should say whether issue is resolved, and issue closed/amended accordingly
 
 ## workflows
 
