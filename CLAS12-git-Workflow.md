@@ -41,7 +41,7 @@ Here `master` is the main branch for development.  This is more similar to our c
 2. make changes, complete task, test changes (including running some/all builtin validation tests)
 3. submit pull request via github website
 4. request accepted/amended/commented/rejected by someone else
-  * if accepted and merged into main branch, probably just delete your branch
+    * if accepted and merged into main branch, probably just delete your branch
 
 ### B (new model)
 Here `development` is the main branch for development and would be used like `master` in _A_ above, i.e. the only modification to the steps is in #1:
