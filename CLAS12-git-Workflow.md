@@ -36,6 +36,7 @@ These serve at least to announce the changes, ideally to put some more eyes on i
   * `git commit -m 'MyEngine:  code cleanup' path/to/cleanedup/files`
 * push local changes to your remote repository:
   * `git push origin development`</s>
+* pull requests via the website
 
 ## github "issues"
 * anyone can make an "issue", and "assign" it to someone
