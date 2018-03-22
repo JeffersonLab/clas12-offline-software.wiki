@@ -20,7 +20,7 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
 * one model is that each issue is addressed on one unique branch of the same name, and the corresponding pull request's comments can/should say whether issue is resolved, and issue closed/amended accordingly
 
 ## workflow
-`development` is the main branch for development.
+`development` is the main branch for development.  No one works on `master`.
 1. fork the repository, switch to `development` branch
 2. make changes, complete task, test changes (including running some/all builtin validation tests)
 3. submit pull request via github website
