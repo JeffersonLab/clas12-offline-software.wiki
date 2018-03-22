@@ -25,7 +25,7 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
 2. make changes, complete task, test changes (including running some/all builtin validation tests)
 3. submit pull request via github website
 4. request accepted/amended/commented/rejected by someone else
-    * if accepted and merged into main branch, probably just delete your branch
+    * if accepted and merged into main branch, maybe/probably just delete your fork
 
 ## general policies
 These serve at least to announce the changes, ideally to put some more eyes on it, hopefully to make development more transparent to all and easier to catch bugs before they propagate.
