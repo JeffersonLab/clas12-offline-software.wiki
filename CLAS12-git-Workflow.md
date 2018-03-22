@@ -4,23 +4,15 @@ One of the main advantages of git (vs svn/cvs) is branches/forks.  Some of the a
 Branches/forks are easiest if used temporarily, for smaller projects with well-defined goals.  Your own neverending branch for all your development, spanning multiple topics, can be a headache if it gets too far behind its mother branch.
 
 ## git commands
-* <s>download the repository:</s>
-  * <s>`git clone https://github.com/jeffersonlab/clas12-offline-software`</s>
 * fork the repository to your github account
 * clone your fork:
   * <s>`git clone https://github.com/githubUserName/clas12-offline-software`</s>
 * switch to the `development` branch:
   * `git checkout development`
-* <s>make a new branch named `myBranch`:
-  * off of master:
-    * `git checkout -b myBranch`
-  * off of `development`:
-    * `git checkout development`
-    * `git checkout -b myBranch development`
 * commit changes in your local repository:
   * `git commit -m 'MyEngine:  code cleanup' path/to/cleanedup/files`
-* push local changes to remote repository:
-  * `git push origin myBranch`</s>
+* push local changes to your remote repository:
+  * `git push origin development`</s>
 
 
 ## github "issues"
