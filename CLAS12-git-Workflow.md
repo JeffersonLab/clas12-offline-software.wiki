@@ -27,7 +27,7 @@ These serve at least to announce the changes, ideally to put some more eyes on i
     * if accepted and merged into main branch, maybe/probably just delete your fork
 
 ## basic git commands
-* fork the repository to your github account via the website
+* fork the repository to your github account via github's website
 * clone your fork:
   * `git clone https://github.com/githubUserName/clas12-offline-software`
 * switch to the `development` branch:
@@ -36,7 +36,7 @@ These serve at least to announce the changes, ideally to put some more eyes on i
   * `git commit -m 'MyEngine:  code cleanup' path/to/cleanedup/files`
 * push local changes to your remote repository:
   * `git push origin development`</s>
-* pull requests via the website
+* pull requests via github's website
 
 ## github "issues"
 * anyone can make an "issue", and "assign" it to someone
