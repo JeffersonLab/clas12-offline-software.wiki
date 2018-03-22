@@ -19,11 +19,12 @@ These serve at least to announce the changes, ideally to put some more eyes on i
   * note that you can also use multiple commit messages (-m) on one commit
 
 ## workflow
-1. fork the repository, switch to `development` branch
+1. fork the repository to your github account, clone your fork, switch to `development` branch
 2. make changes, complete task, test changes (including running some/all builtin validation tests)
 3. submit pull request via github website
+  * from your fork's `development` branch, to the real `development` branch
 4. request accepted/amended/commented/rejected by someone else
-    * if accepted and merged into main branch, maybe/probably just delete your fork
+  * if accepted and merged into main branch, maybe/probably just delete your fork
 
 ## basic git commands
 * fork the repository to your github account via the website
