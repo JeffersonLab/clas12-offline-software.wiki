@@ -6,7 +6,7 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
 ## git commands
 * fork the repository to your github account
 * clone your fork:
-  * <s>`git clone https://github.com/githubUserName/clas12-offline-software`</s>
+  * `git clone https://github.com/githubUserName/clas12-offline-software`
 * switch to the `development` branch:
   * `git checkout development`
 * commit changes in your local repository:
