@@ -4,7 +4,7 @@ One of the main advantages of git (vs svn/cvs) is branches/forks.  Some of the a
 Branches/forks are easiest if used temporarily, for smaller projects with well-defined goals.  Your own neverending branch for all your development, spanning multiple topics, can be a headache if it gets too far behind its mother branch.
 
 ## git commands
-* download the repository:
+* <s>download the repository:</s>
   * `git clone https://github.com/jeffersonlab/clas12-offline-software`
 * switch to the `development` branch:
   * `git checkout development`
