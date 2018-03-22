@@ -5,7 +5,8 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
 
 ## git commands
 * <s>download the repository:</s>
-  * `git clone https://github.com/jeffersonlab/clas12-offline-software`
+  * <s>`git clone https://github.com/jeffersonlab/clas12-offline-software`</s>
+* fork the repository to your github account
 * switch to the `development` branch:
   * `git checkout development`
 * make a new branch named `myBranch`:
