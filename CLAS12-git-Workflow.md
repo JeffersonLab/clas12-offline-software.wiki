@@ -5,6 +5,7 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
 
 ## general policies
 These serve at least to announce the changes, ideally to put some more eyes on it, hopefully to make development more transparent to all and easier to catch bugs before they propagate.
+* `development` is the main branch for development.  No one works on `master`!
 * No direct commits, only pull requests, not even "experts".
 * No pull requests should be accepted by the requester, not even "experts".
 * Pull requests can/should also tag a reviewer and assignee.
@@ -18,7 +19,6 @@ These serve at least to announce the changes, ideally to put some more eyes on i
   * note that you can also use multiple commit messages (-m) on one commit
 
 ## workflow
-`development` is the main branch for development.  No one works on `master`.
 1. fork the repository, switch to `development` branch
 2. make changes, complete task, test changes (including running some/all builtin validation tests)
 3. submit pull request via github website
