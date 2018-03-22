@@ -3,7 +3,7 @@ One of the main advantages of git (vs svn/cvs) is branches/forks.  Some of the a
 ## branches
 Branches/forks are easiest if used temporarily, for smaller projects with well-defined goals.  Your own neverending branch for all your development, spanning multiple topics, can be a headache if it gets too far behind its mother branch.
 
-## git commands
+## basic git commands
 * fork the repository to your github account
 * clone your fork:
   * `git clone https://github.com/githubUserName/clas12-offline-software`
