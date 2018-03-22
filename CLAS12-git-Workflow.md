@@ -6,6 +6,8 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
 ## git commands
 * download the repository:
   * `git clone https://github.com/jeffersonlab/clas12-offline-software`
+* switch to the `development` branch:
+  * `git checkout development`
 * make a new branch named `myBranch`:
   * off of master:
     * `git checkout -b myBranch`
