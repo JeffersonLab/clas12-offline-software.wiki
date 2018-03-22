@@ -19,9 +19,15 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
 * anyone can make an "issue", and "assign" it to someone
 * one model is that each issue is addressed on one unique branch of the same name, and the corresponding pull request's comments can/should say whether issue is resolved, and issue closed/amended accordingly
 
-## workflows
+## workflow
+`development` is the main branch for development.
+1. fork the repository, switch to `development` branch
+2. make changes, complete task, test changes (including running some/all builtin validation tests)
+3. submit pull request via github website
+4. request accepted/amended/commented/rejected by someone else
+    * if accepted and merged into main branch, probably just delete your branch
 
-### general policies
+## general policies
 These serve at least to announce the changes, ideally to put some more eyes on it, hopefully to make development more transparent to all and easier to catch bugs before they propagate.
 * No direct commits, only pull requests, not even "experts".
 * No pull requests should be accepted by the requester, not even "experts".
@@ -34,11 +40,3 @@ These serve at least to announce the changes, ideally to put some more eyes on i
   * concisely state what was really changed
   * can/should reference the packake/dir that was upgraded
   * note that you can also use multiple commit messages (-m) on one commit
-
-### 
-`development` is the main branch for development.
-1. fork the repository, switch to `development` branch
-2. make changes, complete task, test changes (including running some/all builtin validation tests)
-3. submit pull request via github website
-4. request accepted/amended/commented/rejected by someone else
-    * if accepted and merged into main branch, probably just delete your branch
