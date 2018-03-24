@@ -31,8 +31,8 @@ These policies all serve at least to announce the changes, ideally to put some m
 * fork the repository to your github account via github's website
 * clone your fork:
   * `git clone https://github.com/githubUserName/clas12-offline-software`
-* this is the most important git command, learn what its output means:
-  * **`git status`**
+* _this is the most important git command; learn what its output means before doing anything else:_
+  * `git status`
 * switch to the `development` branch:
   * `git checkout development`
 * commit changes in your local repository:
