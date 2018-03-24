@@ -12,7 +12,7 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
 * `development` branch is merged into `master` by the software librarian
   * upon decision of software leader, e.g. for a new release
 * All commits should have useful messages
-  * e.g. just 'minor' or 'updated [my detector]' are not very useful
+  * e.g. just 'minor' or 'updated [my detector]' or 'cleanup' are pretty useless
   * concisely state what was really changed
   * can/should reference the packake/dir that was upgraded
   * note that you can also use multiple commit messages (-m) on one commit
