@@ -17,7 +17,7 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
   * can/should reference the packake/dir that was upgraded
   * note that you can also use multiple commit messages (-m) on one commit
 
-These serve at least to announce the changes, ideally to put some more eyes on it, hopefully to make development more transparent to all and easier to catch bugs before they propagate.
+These policies all serve at least to announce the changes, ideally to put some more eyes on it, hopefully to make development more transparent to all and easier to catch bugs before they propagate.
 
 ## workflow
 1. fork the repository to your github account, clone your fork, switch to `development` branch
