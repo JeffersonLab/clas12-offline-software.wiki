@@ -32,7 +32,7 @@ These policies all serve at least to announce the changes, ideally to put some m
 * clone your fork:
   * `git clone https://github.com/githubUserName/clas12-offline-software`
 * this is the most important git command, learn what its output means:
-  * `**git status**`
+  * **`git status`**
 * switch to the `development` branch:
   * `git checkout development`
 * commit changes in your local repository:
