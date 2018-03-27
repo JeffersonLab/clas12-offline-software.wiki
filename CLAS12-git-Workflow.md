@@ -9,6 +9,7 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
 * No pull requests should be accepted by the requester, not even "experts".
 * Pull requests can/should also tag a reviewer and assignee.
 * All releases are done on `master`, pre-releases can be done on `development`
+  * Tags named `#a.#.# are from `master`, while `#b.#.#` is from `development`
 * `development` branch is merged into `master` by the software librarian
   * upon decision of software leader, e.g. for a new release
 * All commits should have useful messages
@@ -35,6 +36,7 @@ These policies all serve at least to announce the changes, ideally to put some m
   * `git status`
 * switch to the `development` branch:
   * `git checkout development`
+  * Note, the default branch is now `development` so this command isn't necessary
 * commit changes in your local repository:
   * `git commit -m 'MyEngine:  code cleanup' path/to/cleanedup/files`
 * push local changes to your remote repository:
