@@ -9,7 +9,7 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
 * No pull requests should be accepted by the requester, not even "experts".
 * Pull requests can/should also tag a reviewer and assignee.
 * All releases are done on `master`, pre-releases can be done on `development`
-  * Tags named `#a.#.# are from `master`, while `#b.#.#` is from `development`
+  * Tags named `#a.#.#` are from `master` branch, while `#b.#.#` is from `development`
 * `development` branch is merged into `master` by the software librarian
   * upon decision of software leader, e.g. for a new release
 * All commits should have useful messages
