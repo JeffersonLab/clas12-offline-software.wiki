@@ -37,7 +37,7 @@ These policies all serve at least to announce the changes, ideally to put some m
   * `git status`
 * switch to the `development` branch:
   * `git checkout development`
-  * Note, the default branch is now `development` so this command isn't necessary
+  * Note, the default branch is now `development` so this command isn't necessary unless you switched branches.  Run `git status` to check what branch you're working on.
 * commit changes in your local repository:
   * `git commit -m 'MyEngine:  code cleanup' path/to/cleanedup/files`
 * push local changes to your remote repository:
