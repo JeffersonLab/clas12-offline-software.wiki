@@ -23,7 +23,9 @@ These policies all serve at least to announce the changes, ideally to put some m
 
 ## workflow
 1. fork the repository to your github account, clone your fork, switch to `development` branch
-2. make changes, complete task, test changes (including running some/all builtin validation tests)
+2. make changes, complete task, test changes
+    * including running some/all builtin validation tests
+    * and surely make sure it actually compiles!
 3. submit pull request via github website
     * from your fork's `development` branch, to the real `development` branch
 4. request accepted/amended/commented/rejected by someone else
