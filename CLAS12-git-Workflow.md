@@ -5,8 +5,8 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
 
 ## general policies
 * `development` is the main branch for development.  No one works on `master`!
-* No direct commits, only pull requests, not even "experts".
-* No pull requests should be accepted by the requester, not even "experts".
+* No direct commits, only pull requests, not even "experts"!
+* No pull requests should be accepted by the requester, not even "experts"!
 * Pull requests can/should also tag a reviewer and assignee.
 * All releases are done on `master`, pre-releases can be done on `development`
   * Tags with an "a" in their name are from `master` branch
