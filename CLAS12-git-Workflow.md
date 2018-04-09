@@ -16,7 +16,7 @@ Branches/forks are easiest if used temporarily, for smaller projects with well-d
 * All commits should have useful messages
   * e.g. just 'minor' or 'updated [my detector]' or 'cleanup' are pretty useless commit messages
   * concisely state what was really changed
-  * can/should reference the packake/dir that was upgraded
+  * can/should reference the package/dir that was upgraded
   * note that you can also use multiple commit messages (-m) on one commit
 
 These policies all serve at least to announce the changes, ideally to put some more eyes on it, hopefully to make development more transparent to all and easier to catch bugs before they propagate.
