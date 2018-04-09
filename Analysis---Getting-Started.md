@@ -74,4 +74,4 @@ public final class RECDataParticle {
     public final List<RECScintillatorBank> recScintillators;
     public final List<RECTrackBank> recTracks;
 ```
-Each list is made final and unmodifiable to ensure the original data structure. Since user often needs to change certain variables of the particle, e.g. momentum corrections, vertex corrections, the instance of `Particle` class is created named `particle`. `particle` is initialized using the data from `RECParticleBank` class but can be changed later if/when needed. The original variables are stored in an immutable `RECParticleBank` instance `recParticle` as shown above.
+Each list is made final and unmodifiable to ensure the original data structure. Since user often needs to change certain variables of the particle, e.g. momentum corrections, vertex corrections, the instance of `Particle` class is created named `particle`. It is initialized using the data from `RECParticleBank` class but can be changed later if/when needed. The original variables are stored in an immutable `RECParticleBank` instance `recParticle` as shown above.
