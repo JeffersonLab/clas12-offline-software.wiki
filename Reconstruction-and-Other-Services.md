@@ -1,4 +1,5 @@
-These are links to documentation contained in the development branch of the COATJAVA source tree.
+These are links to documentation contained in the COATJAVA software repository near the corresponding source code.  They point to the version on the current development branch.
+
 ## [Event Builder](../tree/development/reconstruction/eb)
 ### [DSTs](../tree/development/reconstruction/eb/doc/dst.md)
 ## [Central Tracking](../tree/development/reconstruction/cvt)
